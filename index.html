@@ -1,326 +1,763 @@
+
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="pt-PT">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gonzalo Segovia | Perfil Profissional & Portfólio</title>
-  <meta name="description" content="Perfil profissional, competências técnicas e portfólio de formação de Gonzalo Segovia - Esposende / Braga, Portugal." />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gonzalo Segovia | Técnico de Instalações Elétricas</title>
+
+  <meta name="description" content="Perfil profissional de Gonzalo Segovia. Experiência industrial, metalomecânica, logística e formação em Técnico de Instalações Elétricas no IEFP.">
+  <meta name="theme-color" content="#101d32">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <!-- BARRA DE NAVEGAÇÃO -->
+  <!-- NAVEGAÇÃO -->
   <header class="navbar">
     <div class="container nav-content">
-      <a href="#inicio" class="logo">Gonzalo<span>Segovia</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">☰</button>
-      <nav class="nav-links" id="navLinks">
+
+      <a href="#inicio" class="logo" aria-label="Gonzalo Segovia - Início">
+        GS<span>.</span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Abrir menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+        type="button"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
         <a href="#sobre">Sobre mim</a>
         <a href="#competencias">Competências</a>
-        <a href="#portfolio">Formação & Portfólio</a>
+        <a href="#portfolio">Portfólio</a>
         <a href="#experiencia">Experiência</a>
-        <a href="#contacto" class="btn-nav">Contactar</a>
+        <a href="#contacto" class="nav-contact">Contactar <span>↗</span></a>
       </nav>
+
     </div>
   </header>
 
-  <!-- CABEÇALHO / HERO -->
-  <section id="inicio" class="hero">
-    <div class="container hero-grid">
-      <div class="hero-profile">
-        <div class="photo-frame">
-          <!-- Guarda a tua foto na mesma pasta com o nome foto.png -->
-          <img src="foto.png" alt="Gonzalo Ramón Segovia Badaracco" />
-        </div>
-      </div>
+  <main>
 
-      <div class="hero-info">
-        <span class="badge">Esposende / Braga, Portugal · Autorização de Trabalho Portuguesa</span>
-        <h1>Gonzalo Ramón Segovia Badaracco</h1>
-        <p class="role-headline">Técnico de Instalações Elétricas (Em Formação - Nível 4 QEQ) · Experiência Industrial & Metalomecânica</p>
-        <p class="subtitle">
-          Profissional disciplinado, orientado para a segurança, qualidade e melhoria contínua, aliando sólida experiência prática em ambiente industrial e estruturas metálicas à especialização técnica em eletricidade.
-        </p>
-        <div class="hero-actions">
-          <a href="#contacto" class="btn btn-primary">Enviar Mensagem</a>
-          <a href="https://gonzasego.github.io/gonzalosegovia.github.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-            Portal de Formação Técnica ↗
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- APRESENTAÇÃO PRINCIPAL -->
+    <section id="inicio" class="hero">
 
-  <!-- SOBRE MIM -->
-  <section id="sobre" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2>Sobre mim</h2>
-        <p>Resumo profissional e objetivos</p>
-      </div>
-      <div class="about-card">
-        <p>
-          Conto com um percurso profissional sólido e diversificado nas áreas industrial, metalomecânica, logística e de segurança pública. Ao longo da minha trajetória em Portugal e na Argentina, desenvolvi elevado rigor operacional, cumprimento estrito de normas de segurança e facilidade de adaptação a diferentes equipas e exigências técnicas.
-        </p>
-        <p>
-          Atualmente frequento o curso de <strong>Técnico de Instalações Elétricas (Nível 4)</strong> no IEFP de Braga, integrando a minha experiência prática com ferramentas, máquinas industriais e montagem em obra ao desenvolvimento técnico em sistemas elétricos e eletrónicos.
-        </p>
-        <div class="quick-facts">
-          <div><strong>Localização:</strong> Esposende / Braga, Portugal</div>
-          <div><strong>Formação Atual:</strong> Instalações Elétricas (IEFP)</div>
-          <div><strong>Idiomas:</strong> Espanhol (Nativo) · Português (Comunicação / A2)</div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="hero-decoration hero-decoration-one"></div>
+      <div class="hero-decoration hero-decoration-two"></div>
 
-  <!-- COMPETÊNCIAS TÉCNICAS -->
-  <section id="competencias" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <h2>Competências Técnicas</h2>
-        <p>Capacidades consolidadas em contexto real e especialização atual</p>
-      </div>
-      <div class="grid-3">
-        <div class="card card-featured">
-          <span class="card-tag">Em Formação · IEFP</span>
-          <h3>Instalações Elétricas (Nível 4)</h3>
-          <p>Análise de circuitos elétricos e eletrónicos, instalações residenciais e industriais, manutenção e normas de segurança elétrica.</p>
-        </div>
+      <div class="container hero-grid">
 
-        <div class="card">
-          <h3>Operação de Máquinas Industriais</h3>
-          <p>Operação de empilhador e ponte rolante, operação segura de equipamentos industriais e apoio no carregamento de fornos de fundição.</p>
-        </div>
+        <div class="hero-profile">
+          <div class="photo-frame">
+            <img
+              src="foto.png"
+              alt="Fotografia profissional de Gonzalo Segovia"
+              fetchpriority="high"
+            >
+          </div>
 
-        <div class="card">
-          <h3>Metalurgia e Estruturas Metálicas</h3>
-          <p>Corte, desbaste, furação, preparação e acabamento de estruturas metálicas, montagem em obra e pontos de soldadura (noções de MIG/MAG).</p>
-        </div>
-
-        <div class="card">
-          <h3>Ferramentas Manuais e Elétricas</h3>
-          <p>Domínio seguro de rebarbadora, berbequim, aparafusadora, lixadora e ferramentas manuais de oficina e montagem em obra.</p>
-        </div>
-
-        <div class="card">
-          <h3>Manutenção, Qualidade e Segurança</h3>
-          <p>Inspeções visuais, ajustes e manutenção preventiva de máquinas, controlo de qualidade e cumprimento rigoroso de normas de segurança.</p>
-        </div>
-
-        <div class="card">
-          <h3>Logística e Informática Básica</h3>
-          <p>Rotação de stock, controlo de prazos de validade, normas de higiene alimentar, utilização de PC e noções de reparação de hardware.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FORMAÇÃO & PORTFÓLIO -->
-  <section id="portfolio" class="section">
-    <div class="container">
-      <div class="section-header">
-        <h2>Formação & Portfólio Prático</h2>
-        <p>Evidências de aprendizagem técnica e projetos em curso</p>
-      </div>
-      <div class="grid-3">
-        <div class="card card-featured">
-          <span class="card-tag">Repositório Paralelo</span>
-          <h3>Portal de Progresso de Formação</h3>
-          <p>
-            Registo detalhado e organizado das Unidades de Competência (UFCDs) no IEFP, esquemas elétricos, relatórios e evolução prática.
-          </p>
-          <a href="https://gonzasego.github.io/gonzalosegovia.github.io/" target="_blank" rel="noopener noreferrer" class="link-arrow">
-            Explorar site de formação ↗
-          </a>
-        </div>
-
-        <div class="card">
-          <span class="card-tag">Eletrónica Prática</span>
-          <h3>Prototipagem em Bancada</h3>
-          <p>
-            Montagem e teste de circuitos em protoboard, fontes de alimentação reguladas (5V–15V), osciladores e instrumentação de teste.
-          </p>
-        </div>
-
-        <div class="card">
-          <span class="card-tag">Obra & Indústria</span>
-          <h3>Montagem Estrutural</h3>
-          <p>
-            Participação em projetos de montagem de estruturas metálicas em Portugal e no estrangeiro sob prazos e padrões técnicos exigentes.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIÊNCIA E EDUCAÇÃO -->
-  <section id="experiencia" class="section section-alt">
-    <div class="container">
-      <div class="section-header">
-        <h2>Percurso Profissional & Educação</h2>
-        <p>Histórico laboral e qualificações</p>
-      </div>
-      <div class="timeline-layout">
-        <div>
-          <h3 class="col-title">Experiência Profissional</h3>
-          <div class="timeline">
-            <div class="t-item">
-              <span class="t-date">08/2026</span>
-              <h4>Empregado de Andares</h4>
-              <p class="t-place">Axis Ofir Beach Resort Hotel · Esposende, Portugal</p>
-              <p>Higienização, organização de quartos, reposição de consumíveis e reporte de avarias à manutenção.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">03/2026 – 08/2026</span>
-              <h4>Ajudante de Montagem de Estrutura Metálica</h4>
-              <p class="t-place">METALGAL SRL · Castelo de Neiva, Portugal</p>
-              <p>Montagem de estruturas metálicas e suportes em obra, pontos de soldadura e ferramentas elétricas em projetos nacionais e internacionais.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">09/2025 – 02/2026</span>
-              <h4>Repositor de Supermercado</h4>
-              <p class="t-place">Continente · Barcelos, Portugal</p>
-              <p>Gestão de produtos frescos, rotação de stock, controlo de validades e atendimento ao cliente.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">05/2025 – 09/2025</span>
-              <h4>Serralheiro</h4>
-              <p class="t-place">Verto Engenharia do Metal · Esposende, Portugal</p>
-              <p>Corte, desbaste, furação e acabamento de estruturas metálicas com controlo de qualidade e segurança.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">04/2024 – 05/2025</span>
-              <h4>Operário de Produção</h4>
-              <p class="t-place">SOLIDAL Condutores Elétricos · Esposende, Portugal</p>
-              <p>Produção e carregamento de fornos de fundição, operação de empilhador e ponte rolante e inspeções visuais.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">01/2024 – 04/2024</span>
-              <h4>Trabalhador de Apoio Industrial</h4>
-              <p class="t-place">HENFILGON - Pintura e Acabamentos, Lda · Esposende, Portugal</p>
-              <p>Apoio em pintura industrial de peças automóveis, montagem/desmontagem e manutenção preventiva.</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">2009 – 2023</span>
-              <h4>Forças de Segurança e Defesa (Polícia / Gendarmeria / Exército)</h4>
-              <p class="t-place">Argentina (Buenos Aires / Santa Cruz)</p>
-              <p>Ordem pública, prevenção, proteção de fronteiras, apoio logístico e gestão operacional sob protocolos rigorosos.</p>
-            </div>
+          <div class="photo-caption">
+            <span class="status-dot"></span>
+            <span>Em desenvolvimento profissional</span>
           </div>
         </div>
 
-        <div>
-          <h3 class="col-title">Educação & Formação</h3>
-          <div class="timeline">
-            <div class="t-item">
-              <span class="t-date">09/2026 – Atual</span>
-              <h4>Técnico de Instalações Elétricas (QEQ Nível 4)</h4>
-              <p class="t-place">IEFP · Braga, Portugal</p>
-              <p>Formação técnica certificada em instalações elétricas, automação e manutenção.</p>
+        <div class="hero-info">
+
+          <div class="hero-location">
+            <span class="location-icon">⌖</span>
+            Esposende / Braga, Portugal
+          </div>
+
+          <p class="hero-eyebrow">PERFIL PROFISSIONAL</p>
+
+          <h1>
+            Gonzalo Ramón
+            <span>Segovia Badaracco</span>
+          </h1>
+
+          <h2 class="role-headline">
+            Técnico de Instalações Elétricas
+            <span>· Em formação · QEQ Nível 4</span>
+          </h2>
+
+          <p class="subtitle">
+            Profissional com experiência em ambiente industrial,
+            metalomecânica, estruturas metálicas e logística.
+            Atualmente a desenvolver competências técnicas na área
+            das instalações elétricas, aliando experiência prática,
+            rigor operacional e compromisso com a segurança.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contacto" class="btn btn-primary">
+              Entrar em contacto <span>↗</span>
+            </a>
+
+            <a
+              href="https://gonzasego.github.io/gonzalosegovia.github.io/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              Formação IEFP <span>↗</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div>
+              <strong>Industrial</strong>
+              <span>Experiência prática</span>
             </div>
 
-            <div class="t-item">
-              <span class="t-date">02/2025</span>
-              <h4>Curso de Soldadura MIG/MAG (Introdução · 10h)</h4>
-              <p class="t-place">OGA Soldaduras · Viana do Castelo, Portugal</p>
+            <div>
+              <strong>QEQ Nível 4</strong>
+              <span>Em formação no IEFP</span>
             </div>
 
-            <div class="t-item">
-              <span class="t-date">2005 – 2011</span>
-              <h4>Ensino Secundário (12.º Ano concluído)</h4>
-              <p class="t-place">Centro Cultural Correntino · Argentina</p>
-            </div>
-
-            <div class="t-item">
-              <span class="t-date">2006</span>
-              <h4>Operador de PC & Reparação de Computadores</h4>
-              <p class="t-place">Instituto Mecenas · Argentina</p>
+            <div>
+              <strong>Portugal</strong>
+              <span>Esposende / Braga</span>
             </div>
           </div>
+
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- CONTACTO PROPORCIONADO -->
-  <section id="contacto" class="section">
-    <div class="container">
-      <div class="contact-card">
-        <div class="contact-header">
-          <h2>Entrar em Contacto</h2>
+      <div class="hero-bottom-line"></div>
+    </section>
+
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">01 / APRESENTAÇÃO</span>
+          <h2>Sobre mim</h2>
+          <p>Experiência, competências e objetivos profissionais.</p>
+        </div>
+
+        <div class="about-layout">
+
+          <div class="about-card">
+            <div class="about-icon">✦</div>
+
+            <h3>Experiência que se transforma em conhecimento técnico.</h3>
+
+            <p>
+              Conto com um percurso profissional diversificado nas áreas
+              industrial, metalomecânica, logística e segurança pública.
+              Ao longo da minha trajetória em Portugal e na Argentina,
+              desenvolvi rigor operacional, cumprimento de normas de
+              segurança e capacidade de adaptação a diferentes equipas
+              e exigências técnicas.
+            </p>
+
+            <p>
+              Atualmente frequento o curso de
+              <strong>Técnico de Instalações Elétricas (QEQ Nível 4)</strong>
+              no IEFP de Braga, integrando a minha experiência prática
+              com ferramentas, máquinas industriais e montagem em obra
+              ao desenvolvimento de conhecimentos em sistemas elétricos
+              e eletrónicos.
+            </p>
+          </div>
+
+          <aside class="about-details">
+
+            <div class="detail-item">
+              <span class="detail-icon">⌖</span>
+              <div>
+                <span class="detail-label">Localização</span>
+                <strong>Esposende / Braga, Portugal</strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">⚡</span>
+              <div>
+                <span class="detail-label">Formação atual</span>
+                <strong>Instalações Elétricas · IEFP</strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">◈</span>
+              <div>
+                <span class="detail-label">Idiomas</span>
+                <strong>Espanhol nativo · Português A2</strong>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-icon">✓</span>
+              <div>
+                <span class="detail-label">Orientação profissional</span>
+                <strong>Indústria, manutenção e eletricidade</strong>
+              </div>
+            </div>
+
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPETÊNCIAS -->
+    <section id="competencias" class="section section-dark">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">02 / CAPACIDADES</span>
+          <h2>Competências Técnicas</h2>
           <p>
-            Deixe os seus dados e mensagem abaixo para oportunidades profissionais, estágios na área elétrica ou para solicitar o meu currículo completo em PDF.
+            Conhecimentos adquiridos em contexto profissional
+            e competências em desenvolvimento.
           </p>
         </div>
 
-        <form id="contactForm" action="https://formspree.io/f/xjyrkrzy" method="POST">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="nome">Nome ou Empresa *</label>
-              <input type="text" id="nome" name="nome" placeholder="Ex: João Silva / Empresa Lda." required />
+        <div class="skills-grid">
+
+          <article class="skill-card skill-featured">
+            <div class="skill-top">
+              <span class="skill-icon">ϟ</span>
+              <span class="skill-number">01</span>
             </div>
 
-            <div class="form-group">
-              <label for="email">O seu Email *</label>
-              <input type="email" id="email" name="email" placeholder="exemplo@empresa.pt" required />
+            <span class="skill-tag">EM FORMAÇÃO · IEFP</span>
+
+            <h3>Instalações Elétricas</h3>
+
+            <p>
+              Formação técnica em análise de circuitos elétricos
+              e eletrónicos, instalações residenciais e industriais,
+              manutenção e normas de segurança elétrica.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-icon">⚙</span>
+              <span class="skill-number">02</span>
             </div>
-          </div>
 
-          <div class="form-row">
-            <div class="form-group">
-              <label for="telefone">Telefone (Opcional)</label>
-              <input type="tel" id="telefone" name="telefone" placeholder="+351 9XX XXX XXX" />
+            <h3>Operação de Máquinas Industriais</h3>
+
+            <p>
+              Operação de empilhador e ponte rolante,
+              equipamentos industriais e apoio no carregamento
+              de fornos de fundição.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-icon">▤</span>
+              <span class="skill-number">03</span>
             </div>
 
-            <div class="form-group">
-              <label for="assunto">Assunto *</label>
-              <select id="assunto" name="assunto" required>
-                <option value="Oportunidade de Emprego">Oportunidade de Emprego</option>
-                <option value="Estágio / Área Elétrica">Estágio / Área Elétrica</option>
-                <option value="Solicitar CV Completo (PDF)">Solicitar CV Completo (PDF)</option>
-                <option value="Outro Assunto">Outro Assunto</option>
-              </select>
+            <h3>Metalurgia e Estruturas Metálicas</h3>
+
+            <p>
+              Corte, desbaste, furação, preparação e acabamento
+              de estruturas metálicas, montagem em obra
+              e conhecimentos básicos de soldadura MIG/MAG.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-icon">⌁</span>
+              <span class="skill-number">04</span>
             </div>
-          </div>
 
-          <div class="form-group">
-            <label for="message">Mensagem *</label>
-            <textarea id="message" name="message" rows="4" placeholder="Escreva aqui a sua mensagem..." required></textarea>
-          </div>
+            <h3>Ferramentas Manuais e Elétricas</h3>
 
-          <input type="text" name="_gotcha" style="display:none" />
+            <p>
+              Utilização de rebarbadora, berbequim,
+              aparafusadora, lixadora e ferramentas manuais
+              de oficina e montagem em obra.
+            </p>
+          </article>
 
-          <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">Enviar Mensagem</button>
-          <p id="formStatus" class="form-status" role="status"></p>
-        </form>
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-icon">✓</span>
+              <span class="skill-number">05</span>
+            </div>
 
-        <p class="privacy-footer">
-          Por proteção de privacidade, dados pessoais sensíveis não são exibidos publicamente nesta página.
-        </p>
+            <h3>Manutenção, Qualidade e Segurança</h3>
+
+            <p>
+              Inspeções visuais, ajustes, manutenção preventiva
+              de máquinas, controlo de qualidade e cumprimento
+              de normas de segurança.
+            </p>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-top">
+              <span class="skill-icon">▦</span>
+              <span class="skill-number">06</span>
+            </div>
+
+            <h3>Logística e Informática Básica</h3>
+
+            <p>
+              Rotação de stock, controlo de validades,
+              higiene alimentar, utilização de computador
+              e conhecimentos básicos de hardware.
+            </p>
+          </article>
+
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <!-- FORMAÇÃO E PORTFÓLIO -->
+    <section id="portfolio" class="section">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">03 / DESENVOLVIMENTO</span>
+          <h2>Formação & Portfólio Prático</h2>
+          <p>
+            Aprendizagem técnica, projetos e evidências
+            do desenvolvimento profissional.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+
+          <article class="portfolio-card portfolio-main">
+
+            <div class="portfolio-visual electrical-visual">
+              <div class="circuit-decoration"></div>
+              <span class="visual-symbol">ϟ</span>
+              <span class="visual-caption">IEFP · QEQ NÍVEL 4</span>
+            </div>
+
+            <div class="portfolio-content">
+              <span class="portfolio-tag">PROJETO PRINCIPAL</span>
+
+              <h3>Portal de Progresso de Formação</h3>
+
+              <p>
+                Plataforma de acompanhamento da formação no IEFP,
+                com registo das Unidades de Competência (UFCDs),
+                materiais de aprendizagem, esquemas elétricos,
+                relatórios e evolução prática.
+              </p>
+
+              <a
+                href="https://gonzasego.github.io/gonzalosegovia.github.io/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="portfolio-link"
+              >
+                Explorar portal de formação <span>↗</span>
+              </a>
+            </div>
+
+          </article>
+
+          <article class="portfolio-card">
+
+            <div class="portfolio-visual electronics-visual">
+              <span class="visual-symbol">⌁</span>
+              <span class="visual-caption">ELETRÓNICA PRÁTICA</span>
+            </div>
+
+            <div class="portfolio-content">
+              <span class="portfolio-tag">APRENDIZAGEM PRÁTICA</span>
+
+              <h3>Prototipagem em Bancada</h3>
+
+              <p>
+                Montagem e teste de circuitos em protoboard,
+                fontes de alimentação reguladas (5V–15V),
+                osciladores e instrumentação de teste.
+              </p>
+            </div>
+
+          </article>
+
+          <article class="portfolio-card">
+
+            <div class="portfolio-visual industry-visual">
+              <span class="visual-symbol">⚙</span>
+              <span class="visual-caption">OBRA & INDÚSTRIA</span>
+            </div>
+
+            <div class="portfolio-content">
+              <span class="portfolio-tag">EXPERIÊNCIA PROFISSIONAL</span>
+
+              <h3>Montagem Estrutural</h3>
+
+              <p>
+                Participação em projetos de montagem de estruturas
+                metálicas em Portugal e no estrangeiro, sob prazos
+                e padrões técnicos exigentes.
+              </p>
+            </div>
+
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIA E EDUCAÇÃO -->
+    <section id="experiencia" class="section section-alt">
+
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="section-kicker">04 / PERCURSO</span>
+          <h2>Experiência & Educação</h2>
+          <p>
+            Percurso profissional e formação académica e técnica.
+          </p>
+        </div>
+
+        <div class="timeline-layout">
+
+          <!-- EXPERIÊNCIA PROFISSIONAL -->
+          <div class="timeline-column">
+
+            <h3 class="timeline-title">
+              <span>01</span> Experiência Profissional
+            </h3>
+
+            <div class="timeline">
+
+              <article class="timeline-item">
+                <span class="timeline-date">08/2026</span>
+                <h4>Empregado de Andares</h4>
+                <p class="timeline-place">Axis Ofir Beach Resort Hotel · Esposende, Portugal</p>
+                <p>
+                  Higienização, organização de quartos,
+                  reposição de consumíveis e reporte de avarias
+                  à manutenção.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">03/2026 – 08/2026</span>
+                <h4>Ajudante de Montagem de Estrutura Metálica</h4>
+                <p class="timeline-place">METALGAL SRL · Castelo de Neiva, Portugal</p>
+                <p>
+                  Montagem de estruturas metálicas e suportes
+                  em obra, pontos de soldadura e utilização
+                  de ferramentas elétricas.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">09/2025 – 02/2026</span>
+                <h4>Repositor de Supermercado</h4>
+                <p class="timeline-place">Continente · Barcelos, Portugal</p>
+                <p>
+                  Gestão de produtos frescos, rotação de stock,
+                  controlo de validades e atendimento ao cliente.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">05/2025 – 09/2025</span>
+                <h4>Serralheiro</h4>
+                <p class="timeline-place">Verto Engenharia do Metal · Esposende, Portugal</p>
+                <p>
+                  Corte, desbaste, furação e acabamento de
+                  estruturas metálicas, com controlo de qualidade
+                  e segurança.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">04/2024 – 05/2025</span>
+                <h4>Operário de Produção</h4>
+                <p class="timeline-place">SOLIDAL Condutores Elétricos · Esposende, Portugal</p>
+                <p>
+                  Produção e carregamento de fornos de fundição,
+                  operação de empilhador e ponte rolante
+                  e inspeções visuais.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">01/2024 – 04/2024</span>
+                <h4>Trabalhador de Apoio Industrial</h4>
+                <p class="timeline-place">HENFILGON - Pintura e Acabamentos, Lda · Esposende, Portugal</p>
+                <p>
+                  Apoio em pintura industrial de peças automóveis,
+                  montagem, desmontagem e manutenção preventiva.
+                </p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2009 – 2023</span>
+                <h4>Forças de Segurança e Defesa</h4>
+                <p class="timeline-place">Polícia / Gendarmeria / Exército · Argentina</p>
+                <p>
+                  Ordem pública, prevenção, proteção de fronteiras,
+                  apoio logístico e gestão operacional sob
+                  protocolos rigorosos.
+                </p>
+              </article>
+
+            </div>
+          </div>
+
+          <!-- EDUCAÇÃO -->
+          <div class="timeline-column education-column">
+
+            <h3 class="timeline-title">
+              <span>02</span> Educação & Formação
+            </h3>
+
+            <div class="timeline">
+
+              <article class="timeline-item timeline-highlight">
+                <span class="timeline-date">09/2026 – Atual</span>
+                <h4>Técnico de Instalações Elétricas</h4>
+                <p class="timeline-place">QEQ Nível 4 · IEFP · Braga, Portugal</p>
+                <p>
+                  Formação técnica em instalações elétricas,
+                  automação e manutenção.
+                </p>
+                <span class="current-label">
+                  <span class="status-dot"></span> Em curso
+                </span>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">02/2025</span>
+                <h4>Curso de Soldadura MIG/MAG</h4>
+                <p class="timeline-place">Introdução · 10 horas · OGA Soldaduras</p>
+                <p>Viana do Castelo, Portugal.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2005 – 2011</span>
+                <h4>Ensino Secundário</h4>
+                <p class="timeline-place">Centro Cultural Correntino · Argentina</p>
+                <p>12.º Ano concluído.</p>
+              </article>
+
+              <article class="timeline-item">
+                <span class="timeline-date">2006</span>
+                <h4>Operador de PC & Reparação de Computadores</h4>
+                <p class="timeline-place">Instituto Mecenas · Argentina</p>
+              </article>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact-section">
+
+      <div class="container">
+
+        <div class="contact-card">
+
+          <div class="contact-intro">
+
+            <span class="section-kicker">05 / CONTACTO</span>
+
+            <h2>Vamos conversar?</h2>
+
+            <p>
+              Estou disponível para contactos relacionados com
+              oportunidades profissionais, estágios na área elétrica
+              ou pedidos do meu currículo completo.
+            </p>
+
+            <div class="contact-note">
+              <span>✉</span>
+              <p>
+                Preencha o formulário. Receberei a sua mensagem
+                por email.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="contact-form-area">
+
+            <form
+              id="contactForm"
+              action="https://formspree.io/f/xjyrkrzy"
+              method="POST"
+            >
+
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label for="nome">Nome ou Empresa *</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Ex.: João Silva"
+                    autocomplete="name"
+                    maxlength="100"
+                    required
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email *</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="exemplo@empresa.pt"
+                    autocomplete="email"
+                    maxlength="150"
+                    required
+                  >
+                </div>
+
+              </div>
+
+              <div class="form-row">
+
+                <div class="form-group">
+                  <label for="telefone">Telefone (opcional)</label>
+                  <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="+351 9XX XXX XXX"
+                    autocomplete="tel"
+                  >
+                </div>
+
+                <div class="form-group">
+                  <label for="assunto">Assunto *</label>
+
+                  <select id="assunto" name="assunto" required>
+                    <option value="" selected disabled>Selecione um assunto</option>
+                    <option value="Oportunidade de Emprego">Oportunidade de Emprego</option>
+                    <option value="Estágio / Área Elétrica">Estágio / Área Elétrica</option>
+                    <option value="Solicitar CV Completo (PDF)">Solicitar CV Completo (PDF)</option>
+                    <option value="Outro Assunto">Outro Assunto</option>
+                  </select>
+                </div>
+
+              </div>
+
+              <div class="form-group">
+                <label for="message">Mensagem *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  maxlength="3000"
+                  placeholder="Escreva aqui a sua mensagem..."
+                  required
+                ></textarea>
+              </div>
+
+              <!-- Proteção antispam Formspree -->
+              <div class="honeypot" aria-hidden="true">
+                <label for="website">Não preencher este campo</label>
+                <input
+                  type="text"
+                  id="website"
+                  name="_gotcha"
+                  tabindex="-1"
+                  autocomplete="off"
+                >
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-submit"
+                id="submitBtn"
+              >
+                Enviar mensagem <span>↗</span>
+              </button>
+
+              <p
+                id="formStatus"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></p>
+
+            </form>
+
+            <p class="privacy-footer">
+              Os dados pessoais sensíveis não são apresentados
+              publicamente nesta página.
+            </p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
 
   <!-- RODAPÉ -->
   <footer class="footer">
-    <div class="container footer-content">
-      <p>© <span id="year"></span> Gonzalo Segovia · Esposende / Braga, Portugal</p>
-      <a href="https://gonzasego.github.io/gonzalosegovia.github.io/" target="_blank" rel="noopener noreferrer">
-        Portal de Formação Técnica ↗
-      </a>
+
+    <div class="container">
+
+      <div class="footer-content">
+
+        <a href="#inicio" class="footer-logo">
+          GS<span>.</span>
+        </a>
+
+        <p>
+          © <span id="year"></span> Gonzalo Segovia.
+          Esposende / Braga, Portugal.
+        </p>
+
+        <a
+          href="https://gonzasego.github.io/gonzalosegovia.github.io/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-link"
+        >
+          Portal de Formação IEFP <span>↗</span>
+        </a>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>Desenvolvimento profissional contínuo.</span>
+        <a href="#inicio">Voltar ao início ↑</a>
+      </div>
+
     </div>
   </footer>
 
   <script src="script.js"></script>
+
 </body>
 </html>
