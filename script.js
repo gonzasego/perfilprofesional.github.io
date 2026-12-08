@@ -1,4 +1,3 @@
-// Año automático en el footer
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Menú móvil
@@ -15,7 +14,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
   });
 });
 
-// Envío de formulario sin salir de la página (Formspree)
+// Envío de formulario Formspree
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");
 const submitBtn = document.getElementById("submitBtn");
@@ -23,19 +22,12 @@ const submitBtn = document.getElementById("submitBtn");
 contactForm.addEventListener("submit", async (e) => {
   e.preventDefault();
 
-  const actionUrl = contactForm.getAttribute("action");
-  if (actionUrl.includes("SEU_ID_FORMSPREE")) {
-    formStatus.textContent = "Configuração pendente: substitua 'SEU_ID_FORMSPREE' pelo seu ID do Formspree no index.html.";
-    formStatus.className = "form-status error";
-    return;
-  }
-
   submitBtn.disabled = true;
   submitBtn.textContent = "A enviar...";
   formStatus.textContent = "";
 
   try {
-    const response = await fetch(actionUrl, {
+    const response = await fetch(contactForm.action, {
       method: "POST",
       body: new FormData(contactForm),
       headers: { Accept: "application/json" }
@@ -46,7 +38,7 @@ contactForm.addEventListener("submit", async (e) => {
       formStatus.className = "form-status success";
       contactForm.reset();
     } else {
-      formStatus.textContent = "Ocorreu um erro ao enviar a mensagem. Tente novamente mais tarde.";
+      formStatus.textContent = "Não foi possível enviar a mensagem. Verifique os campos e tente novamente.";
       formStatus.className = "form-status error";
     }
   } catch (error) {
