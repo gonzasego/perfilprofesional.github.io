@@ -1,0 +1,25 @@
+WEB PROFISSIONAL — GONZALO SEGOVIA
+
+FICHEIROS
+- index.html: estrutura e conteúdo da página.
+- style.css: apresentação visual e comportamento responsivo.
+- script.js: menu, formulário Formspree e sincronização do progresso IEFP.
+- favicon.svg: ícone da página.
+
+ANTES DE PUBLICAR
+1. Copie os ficheiros para o repositório/pasta da WEB PROFISSIONAL, não para o repositório do Diário de Aprendizagem.
+2. Mantenha a sua fotografia com o nome foto.png na mesma pasta de index.html. Se o nome for diferente, altere src="foto.png" no index.html.
+3. O endereço Formspree já está configurado com o endpoint que constava no código que forneceu: https://formspree.io/f/xjyrkrzy.
+4. O progresso lê o ficheiro público datos.json deste repositório:
+   https://github.com/gonzasego/gonzalosegovia.github.io
+   Caminho: /datos.json (ramo main).
+5. O JavaScript usa catalogo_ucs como catálogo e replica a lógica do Diário de Aprendizagem: combina estado_ucs, orden_ucs_formador e entradas para determinar o estado final de cada UC. Conta apenas as UCs com estado final "concluida". Não altere nem duplique esse JSON.
+
+SINCRONIZAÇÃO
+- A página consulta os dados quando é aberta.
+- Enquanto estiver aberta, volta a consultar a cada 5 minutos.
+- Ao regressar a uma aba que ficou em segundo plano, volta a consultar se passaram mais de 60 segundos desde a última consulta bem-sucedida.
+- Se o JSON estiver temporariamente indisponível, a página mostra “Progresso não disponível” e não inventa um valor de 0%.
+
+NOTA
+O ficheiro foto.png não está incluído porque deve manter a sua fotografia original. O CV PDF também não está incluído; adicione-o apenas depois de retirar os dados pessoais que não quer divulgar.
