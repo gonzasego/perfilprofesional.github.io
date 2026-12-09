@@ -52,6 +52,11 @@ button, input, select, textarea { font: inherit; }
 .nav-links a:hover { color: #fff; }
 .nav-links .nav-contact { padding: 10px 17px; color: #fff; border: 1px solid rgba(49,197,232,.55); border-radius: 9px; }
 .nav-links .nav-contact:hover { background: rgba(49,197,232,.12); }
+.language-switch { display: inline-flex; align-items: center; gap: 3px; margin-left: 2px; padding: 4px; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; background: rgba(255,255,255,.04); }
+.lang-btn { min-width: 34px; min-height: 32px; padding: 5px 7px; color: #b7c8db; border: 0; border-radius: 7px; background: transparent; font-size: .72rem; font-weight: 800; cursor: pointer; transition: background .2s ease, color .2s ease; }
+.lang-btn:hover { color: #fff; background: rgba(49,197,232,.12); }
+.lang-btn.active { color: #08243a; background: var(--cyan-400); box-shadow: 0 2px 8px rgba(49,197,232,.25); }
+.lang-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid rgba(255,255,255,.16); border-radius: 10px; background: transparent; cursor: pointer; }
 .menu-toggle span { display: block; width: 19px; height: 2px; margin: 4px auto; border-radius: 2px; background: #fff; transition: transform .2s ease, opacity .2s ease; }
 
@@ -208,6 +213,8 @@ button, input, select, textarea { font: inherit; }
 :focus-visible { outline: 3px solid var(--cyan-400); outline-offset: 3px; }
 
 @media (max-width: 950px) {
+  .nav-content { gap: 18px; }
+  .nav-links { gap: 16px; }
   .hero-grid { grid-template-columns: 230px 1fr; gap: 45px; }
   .photo-frame { width: 215px; height: 215px; }
   .skills-grid { grid-template-columns: repeat(2, 1fr); }
@@ -224,6 +231,7 @@ button, input, select, textarea { font: inherit; }
   .nav-links.active { display: flex; flex-direction: column; }
   .nav-links a { padding: 13px 8px; }
   .nav-links .nav-contact { margin-top: 6px; text-align: center; }
+  .language-switch { align-self: center; margin: 12px 0 0; }
   .menu-toggle.active span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
   .menu-toggle.active span:nth-child(2) { opacity: 0; }
   .menu-toggle.active span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
