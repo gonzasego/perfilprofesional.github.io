@@ -312,3 +312,9 @@ button, input, select, textarea { font: inherit; }
 .skill-icon{color:var(--amber-dark)}
 .skill-chip{background:#fff4d6;color:var(--amber-dark);border-color:#f0d48a}
 @media(max-width:760px){.hero-grid{grid-template-columns:1fr;justify-items:center;text-align:center}.hero-location,.hero-actions{justify-content:center}}
+
+/* Foto rectangular, insignia debajo, sin panel de estadisticas */
+.photo-frame{width:252px;height:300px;border-radius:20px}
+.photo-frame img{border-radius:14px}
+.photo-caption{margin-top:18px}
+.hero-stats{display:none}
