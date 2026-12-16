@@ -373,7 +373,7 @@ function renderTrainingProgress(progress) {
   if (bar) bar.style.width = `${Math.max(0, Math.min(100, progress.percent))}%`;
   const ring = byId("formProgressRing"); const ringPct = byId("formProgressRingPercent");
   if (ring) ring.style.background = `conic-gradient(var(--amber) ${Math.max(0, Math.min(100, progress.percent))}%, #e0e9f0 0%)`;
-  if (ringPct) ringPct.textContent = `${String(progress.percent).replace(".", ",")}%`;
+  if (ringPct) ringPct.textContent = formatPercent(progress.percent);
   if (track) track.setAttribute("aria-valuenow", progress.percent.toFixed(1));
   if (message) message.innerHTML = `<span class="sync-dot" aria-hidden="true"></span> ${t("progress.synced")}`;
 }
