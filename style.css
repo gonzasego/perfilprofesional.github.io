@@ -290,3 +290,25 @@ button, input, select, textarea { font: inherit; }
  .skill-card,.about-card,.training-card{animation:rise .6s ease both}
  @keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
 }
+
+/* Igual a la maqueta aprobada */
+.hero{padding:56px 0 40px}
+.hero-grid{grid-template-columns:260px 1fr;gap:48px}
+.photo-frame{width:230px;height:292px;border-radius:120px 120px 18px 18px}
+.photo-frame img{border-radius:114px 114px 12px 12px}
+.photo-caption{margin-top:-14px;position:relative;z-index:2;border:none;box-shadow:0 10px 25px rgba(245,179,1,.35)}
+.hero h1{font-size:clamp(2.4rem,5vw,3.6rem)}
+.hero-stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}
+.hero-stat{flex:1;min-width:118px;background:rgba(255,255,255,.05);border:1px solid rgba(174,205,231,.18);border-radius:14px;padding:14px}
+.hero-stat strong{display:block;font:800 1.45rem "Manrope",sans-serif;color:var(--amber)}
+.hero-stat span{font-size:.75rem;color:#9fb2c6}
+.section-dark{color:var(--text);background:var(--surface-alt)}
+.section-dark .section-heading h2{color:var(--navy-900)}
+.section-dark .section-heading p{color:var(--muted)}
+.section-dark .section-kicker{color:var(--amber-dark)}
+.skill-card{background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);min-height:0}
+.skill-card h3{color:var(--navy-900)}
+.skill-card p{color:var(--muted)}
+.skill-icon{color:var(--amber-dark)}
+.skill-chip{background:#fff4d6;color:var(--amber-dark);border-color:#f0d48a}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr;justify-items:center;text-align:center}.hero-location,.hero-actions{justify-content:center}}
